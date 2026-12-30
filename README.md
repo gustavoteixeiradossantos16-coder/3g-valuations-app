@@ -4,7 +4,7 @@
 
 App Android para acompanhar o mercado, sua carteira e o preço justo dos ativos.
 
-**[Baixar o APK](https://github.com/gustavoteixeiradossantos16-coder/3g-valuations-app/releases/latest/download/3G-Valuations.apk)** (Android 7 ou superior, 49 MB, versão 1.2.1)
+**[Baixar o APK](https://github.com/gustavoteixeiradossantos16-coder/3g-valuations-app/releases/latest/download/3G-Valuations.apk)** (Android 7 ou superior, 51 MB, versão 1.3.0)
 
 1. Abra o link no celular e baixe o arquivo.
 2. Toque nele e permita a instalação de apps desta fonte.
